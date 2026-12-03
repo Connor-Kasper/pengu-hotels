@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengu Hotels Honolulu</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{
+/* layout: photo hero, then three stacked bands on one ocean palette */
+--deep:#0B3C5D; --ocean:#0B5C7A; --lagoon:#1BA3AC; --foam:#EAF8F6; --sun:#FFD166; --ink:#10283A;
+--display:'Titan One','Arial Black',sans-serif; --body:'DM Sans',system-ui,sans-serif;
+color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--foam);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:absolute;top:0;left:0;right:0;z-index:2;color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+.brand{font-family:var(--display);font-size:22px;letter-spacing:.5px;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-weight:700;font-size:15px}
+nav a{text-decoration:none;padding:6px 0}
+nav a:hover{text-decoration:underline}
+.hero{position:relative;color:#fff;background:var(--deep) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,30,60,.72),rgba(11,60,93,.55) 55%,rgba(11,92,122,.9))}
+.hero .wrap{position:relative;padding-top:130px;padding-bottom:110px}
+.eyebrow{font-weight:700;letter-spacing:3px;font-size:14px;margin:0 0 10px}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(52px,11vw,120px);line-height:.95;margin:0;text-transform:uppercase;text-wrap:balance}
+h1 span{color:var(--sun)}
+.lede{max-width:560px;font-size:19px;font-weight:500;margin:20px 0 28px}
+.btn{display:inline-block;background:var(--sun);color:var(--deep);font-weight:700;font-size:17px;text-decoration:none;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;font-family:var(--body)}
+.btn:hover{background:#ffdf8f}
+.wave{display:block;width:100%;height:60px;margin-top:-59px;position:relative}
+section{padding:64px 0}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0 0 24px;color:var(--ocean);text-wrap:balance}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:16px;padding:24px;border-top:6px solid var(--lagoon)}
+.card h3{margin:0 0 8px;font-size:20px;color:var(--deep)}
+.card p{margin:0}
+.offer{background:var(--ocean);color:#fff}
+.offer h2{color:var(--sun)}
+.offer p{max-width:620px;font-size:19px;margin:0 0 24px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;background:#fff;border-radius:16px;padding:24px;max-width:760px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15px}
+input{font:inherit;padding:11px 12px;border:2px solid #9CC9CF;border-radius:10px;color:var(--ink);background:#fff;min-width:0}
+form .btn{grid-column:1/-1;justify-self:start}
+#thanks{grid-column:1/-1;margin:0;font-weight:700;color:var(--ocean)}
+footer{background:var(--deep);color:#fff;padding:28px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.pieces{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:28px;align-items:start}
+.piece{margin:0;min-width:0}
+.piece-facebook{grid-column:1/-1}
+figcaption{font-weight:700;color:var(--deep);margin:0 0 8px}
+.art{position:relative;width:100%;overflow:hidden;border-radius:12px;background:var(--ocean)}
+.art-inner{position:absolute;left:0;top:0;transform-origin:0 0;line-height:normal;font-size:16px;text-align:left}
+.mail{background:#fff;border-radius:16px;padding:28px;max-width:640px;border-top:6px solid var(--sun)}
+.mail .subject{font-weight:700;color:var(--deep);border-bottom:2px solid #D5ECEA;padding-bottom:12px;margin:0 0 16px}
+.mail p{margin:0 0 14px}.mail ul{margin:0 0 14px;padding-left:22px}.mail p:last-child{margin:0}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="#top">PENGU HOTELS</a>
+<nav aria-label="Main">
+<a href="#stay">The Stay</a>
+<a href="#offer">Kids Surf Free</a>
+<a href="#campaign">Campaign</a>
+<a href="#radio-script">Radio</a>
+<a href="#email">Email</a>
+<a href="#book">Book</a>
+</nav>
+</div>
+</header>
+<main id="top">
+<div class="hero">
+<div class="wrap">
+<p class="eyebrow">HONOLULU, HAWAII</p>
+<h1>Ride the <span>Wave</span></h1>
+<p class="lede">Come to Pengu Hotels for an unforgettably chill tropical experience right by the beach, where you can explore the real Big Z's cabin.</p>
+<a class="btn" href="#book">Book your stay</a>
+</div>
+</div>
+<svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C150 0 300 0 450 30 S750 60 900 30 S1100 5 1200 25 V60 H0Z" fill="#EAF8F6"/></svg>
+<section id="stay">
+<div class="wrap">
+<h2>Why families stay with us</h2>
+<div class="cards">
+<div class="card"><h3>Right by the beach</h3><p>Walk from your room to the sand in minutes and spend the whole day in the water.</p></div>
+<div class="card"><h3>The real Big Z's cabin</h3><p>Step inside the cabin from Surf's Up and see where the legend lived.</p></div>
+<div class="card"><h3>Made for families</h3><p>Rooms for families of four or five, a big pool, and activities for kids ages 6 to 15.</p></div>
+</div>
+</div>
+</section>
+<section id="offer" class="offer">
+<div class="wrap">
+<h2>Kids surf free</h2>
+<p>Book your stay by February 5, 2027, and every kid ages 6 to 15 gets a free surf lesson.</p>
+<a class="btn" href="#book">Claim the offer</a>
+</div>
+</section>
+<section id="campaign">
+<div class="wrap">
+<h2>Our campaign</h2>
+<div class="pieces"><figure class="piece piece-main"><figcaption>Print ad</figcaption><div class="art" data-w="816" data-h="1056" style="aspect-ratio:816/1056"><div class="art-inner" style="width:816px;height:1056px"><div style="position: relative; width: 816px; height: 1056px; box-sizing: border-box; overflow: hidden; background: #0B5C7A; font-family: 'DM Sans', system-ui, sans-serif; color: #ffffff">
+<img src="" data-photo alt="Pengu Hotels pool and towers at sunset in Honolulu" style="position: absolute; left: 0; top: 0; width: 816px; height: 610px; object-fit: cover; object-position: center top; display: block">
+<div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 816px; height: 150px; background: linear-gradient(180deg, rgba(20, 12, 48, 0.72) 0%, rgba(20, 12, 48, 0) 100%)"></div>
+<div style="position: absolute; left: 48px; right: 48px; top: 40px; display: flex; justify-content: space-between; align-items: baseline; color: #ffffff">
+<div style="font-family: 'Titan One', 'Arial Black', sans-serif; font-size: 26px; letter-spacing: 1px">PENGU HOTELS</div>
+<div style="font-size: 16px; font-weight: 700; letter-spacing: 4px">HONOLULU, HAWAII</div>
+</div>
+<svg aria-hidden="true" viewBox="0 0 816 636" width="816" height="636" style="position: absolute; left: 0; top: 420px; display: block">
+<path d="M 0 60 C 100 20 180 20 272 60 S 444 100 544 60 S 716 20 816 60 V 636 H 0 Z" fill="#5FD0C9"></path>
+<path d="M 0 60 C 100 20 180 20 272 60 S 444 100 544 60 S 716 20 816 60" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+<path d="M 0 118 C 70 142 150 142 230 108 S 400 74 490 108 S 680 142 816 100 V 636 H 0 Z" fill="#1BA3AC"></path>
+<path d="M 0 118 C 70 142 150 142 230 108 S 400 74 490 108 S 680 142 816 100" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+<path d="M 0 160 C 110 128 200 128 300 156 S 500 184 610 156 S 760 130 816 146 V 636 H 0 Z" fill="#0B5C7A"></path>
+<path d="M 0 160 C 110 128 200 128 300 156 S 500 184 610 156 S 760 130 816 146" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"></path>
+<path d="M 60 196 q 20 -12 40 0 M 690 190 q 20 -12 40 0 M 380 204 q 16 -10 32 0" fill="none" stroke="#5FD0C9" stroke-width="4" stroke-linecap="round"></path>
+</svg>
+<div style="position: absolute; left: 48px; right: 48px; top: 622px; bottom: 40px; display: flex; flex-direction: column; align-items: center; text-align: center">
+<div role="heading" aria-level="4" style="margin: 0; font-family: 'Titan One', 'Arial Black', sans-serif; font-weight: 400; line-height: 0.92; text-transform: uppercase; white-space: nowrap">
+<span style="display: block; font-size: 88px; color: #ffffff">Ride the</span>
+<span style="display: block; font-size: 172px; color: #FFD166">Wave</span>
+</div>
+<p style="margin: 18px 0 0; max-width: 620px; font-size: 19px; line-height: 1.45; font-weight: 500; text-wrap: balance">Come to Pengu Hotels for an unforgettably chill tropical experience right by the beach, where you can explore the real Big Z's cabin.</p>
+<div style="margin-top: auto; align-self: stretch; display: flex; justify-content: space-between; align-items: baseline; border-top: 2px solid #ffffff; padding-top: 12px; font-size: 16px; font-weight: 700; letter-spacing: 1px">
+<span>PENGU HOTELS &middot; HONOLULU, HAWAII</span>
+<span style="color: #FFD166">Book your stay: PenguHotels.com</span>
+</div>
+</div>
+</div></div></div></figure><figure class="piece piece-instagram"><figcaption>Instagram post</figcaption><div class="art" data-w="1080" data-h="1080" style="aspect-ratio:1080/1080"><div class="art-inner" style="width:1080px;height:1080px"><div style="position: relative; width: 1080px; height: 1080px; box-sizing: border-box; overflow: hidden; background: #0B5C7A; font-family: 'DM Sans', system-ui, sans-serif; color: #ffffff">
+<img src="" data-photo alt="Pengu Hotels pool and towers at sunset in Honolulu" style="position: absolute; left: 0; top: 0; width: 1080px; height: 720px; object-fit: cover; object-position: center top; display: block">
+<svg aria-hidden="true" viewBox="0 0 1080 560" width="1080" height="560" style="position: absolute; left: 0; top: 520px; display: block">
+<path d="M 0 60 C 130 20 240 20 360 60 S 590 100 720 60 S 950 20 1080 60 V 560 H 0 Z" fill="#5FD0C9"></path>
+<path d="M 0 60 C 130 20 240 20 360 60 S 590 100 720 60 S 950 20 1080 60" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"></path>
+<path d="M 0 118 C 90 142 200 142 305 108 S 530 74 650 108 S 900 142 1080 100 V 560 H 0 Z" fill="#1BA3AC"></path>
+<path d="M 0 118 C 90 142 200 142 305 108 S 530 74 650 108 S 900 142 1080 100" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"></path>
+<path d="M 0 160 C 145 128 265 128 400 156 S 660 184 810 156 S 1005 130 1080 146 V 560 H 0 Z" fill="#0B5C7A"></path>
+<path d="M 0 160 C 145 128 265 128 400 156 S 660 184 810 156 S 1005 130 1080 146" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"></path>
+</svg>
+<div style="position: absolute; left: 64px; right: 64px; top: 736px; bottom: 60px; display: flex; flex-direction: column; align-items: center; text-align: center">
+<div role="heading" aria-level="4" style="margin: 0; font-family: 'Titan One', 'Arial Black', sans-serif; font-weight: 400; font-size: 96px; line-height: 1; text-transform: uppercase; white-space: nowrap">Kids <span style="color: #FFD166">surf free</span></div>
+<p style="margin: 20px 0 0; max-width: 860px; font-size: 34px; line-height: 1.35; font-weight: 500; text-wrap: balance">Book your Honolulu stay by February 5, 2027, and kids ages 6 to 15 get a free surf lesson.</p>
+<div style="margin-top: auto; align-self: stretch; display: flex; justify-content: space-between; align-items: baseline; font-size: 28px; font-weight: 700; letter-spacing: 1px">
+<span style="font-family: 'Titan One', 'Arial Black', sans-serif; font-weight: 400">PENGU HOTELS</span>
+<span style="color: #FFD166">PenguHotels.com</span>
+</div>
+</div>
+</div></div></div></figure><figure class="piece piece-facebook"><figcaption>Facebook post</figcaption><div class="art" data-w="1200" data-h="630" style="aspect-ratio:1200/630"><div class="art-inner" style="width:1200px;height:630px"><div style="position: relative; width: 1200px; height: 630px; box-sizing: border-box; overflow: hidden; background: #0B3C5D; font-family: 'DM Sans', system-ui, sans-serif; color: #ffffff">
+<img src="" data-photo alt="Pengu Hotels pool and towers at sunset in Honolulu" style="position: absolute; left: 0; top: 0; width: 1200px; height: 630px; object-fit: cover; display: block">
+<div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 1200px; height: 630px; background: linear-gradient(90deg, rgba(11, 30, 60, 0.9) 0%, rgba(11, 30, 60, 0.75) 45%, rgba(11, 30, 60, 0.15) 100%)"></div>
+<svg aria-hidden="true" viewBox="0 0 1200 100" width="1200" height="100" style="position: absolute; left: 0; top: 530px; display: block">
+<path d="M 0 40 C 150 10 300 10 450 40 S 750 70 900 40 S 1100 15 1200 35 V 100 H 0 Z" fill="#1BA3AC"></path>
+<path d="M 0 40 C 150 10 300 10 450 40 S 750 70 900 40 S 1100 15 1200 35" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+</svg>
+<div style="position: absolute; left: 64px; top: 56px; width: 640px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<div style="font-size: 22px; font-weight: 700; letter-spacing: 3px">PENGU HOTELS &middot; HONOLULU, HAWAII</div>
+<div role="heading" aria-level="4" style="margin: 0; font-family: 'Titan One', 'Arial Black', sans-serif; font-weight: 400; line-height: 0.94; text-transform: uppercase; white-space: nowrap">
+<span style="display: block; font-size: 72px">Ride the</span>
+<span style="display: block; font-size: 150px; color: #FFD166">Wave</span>
+</div>
+<p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 500">An unforgettably chill family vacation right by the beach. Explore the real Big Z's cabin.</p>
+<div style="background: #FFD166; color: #0B3C5D; font-size: 24px; font-weight: 700; padding: 10px 24px; border-radius: 999px">Book at PenguHotels.com</div>
+</div>
+</div></div></div></figure></div>
+</div>
+</section>
+<section id="radio-script" style="padding-top:0">
+<div class="wrap">
+<h2>Our radio commercial</h2>
+<div class="mail">
+<p class="subject">30-second script</p>
+<p><strong>SFX:</strong> Waves crashing, upbeat ukulele music.</p>
+<p><strong>ANNOUNCER:</strong> Ready to ride the wave? Surf on over to Pengu Hotels in Honolulu, Hawaii!</p>
+<p><strong>SFX:</strong> Kids cheering.</p>
+<p><strong>ANNOUNCER:</strong> Stay steps from the beach, catch a wave, and explore the real Big Z's cabin, straight from Surf's Up. Book now and kids ages 6 to 15 get a free surf lesson.</p>
+<p><strong>ANNOUNCER:</strong> Pengu Hotels. An unforgettably chill family vacation. Book today at PenguHotels.com.</p>
+<p><strong>SFX:</strong> Wave crash, music fades out.</p>
+</div>
+</div>
+</section>
+<section id="email" style="padding-top:0">
+<div class="wrap">
+<h2>Our email</h2>
+<div class="mail">
+<p class="subject">Subject: Ride the wave: kids surf free at Pengu Hotels</p>
+<p>Aloha!</p>
+<p>Your family's most chill vacation is waiting in Honolulu. At Pengu Hotels you can:</p>
+<ul><li>Stay right by the beach</li><li>Explore the real Big Z's cabin from Surf's Up</li><li>Catch your first wave together</li></ul>
+<p>Book your stay by February 5, 2027, and every kid ages 6 to 15 gets a free surf lesson.</p>
+<p>Book now at PenguHotels.com.</p>
+<p>See you on the waves,<br>The Pengu Hotels Team</p>
+</div>
+</div>
+</section>
+<section id="book">
+<div class="wrap">
+<h2>Book your stay</h2>
+<form id="bookform">
+<label for="name">Name<input id="name" name="name" required autocomplete="name"></label>
+<label for="email">Email<input id="email" name="email" type="email" required autocomplete="email"></label>
+<label for="checkin">Check-in<input id="checkin" name="checkin" type="date" required></label>
+<label for="checkout">Check-out<input id="checkout" name="checkout" type="date" required></label>
+<label for="guests">Guests<input id="guests" name="guests" type="number" min="1" max="8" value="4" required></label>
+<button class="btn" type="submit">Request my booking</button>
+<p id="thanks" role="status" hidden>Mahalo! Your booking request is in. We'll see you on the waves.</p>
+</form>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<span>Pengu Hotels &middot; Honolulu, Hawaii &middot; PenguHotels.com</span>
+<span>Student project for Marketing 3. Not a real hotel.</span>
+</div>
+</footer>
+<script src="photo.js"></script>
+<script>
+document.querySelectorAll("img[data-photo]").forEach(function(i){i.src=PHOTO;});
+document.querySelector(".hero").style.backgroundImage="url("+PHOTO+")";
+document.getElementById('bookform').addEventListener('submit', function (e) {
+e.preventDefault();
+document.getElementById('thanks').hidden = false;
+});
+function fitArt(){document.querySelectorAll('.art').forEach(function(a){a.firstElementChild.style.transform='scale('+(a.clientWidth/a.dataset.w)+')';});}
+window.addEventListener('resize',fitArt);window.addEventListener('load',fitArt);fitArt();
+if(window.ResizeObserver){new ResizeObserver(fitArt).observe(document.body);}
+function goHash(){var id=location.hash.slice(1);if(!id)return;var el=document.getElementById(id);if(el)el.scrollIntoView();}
+window.addEventListener('hashchange',goHash);window.addEventListener('load',function(){setTimeout(goHash,150);});
+</script>
+</body>
+</html>
